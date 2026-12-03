@@ -1,0 +1,18 @@
+{
+  "name": "摩斯手电筒 · Morse Light",
+  "short_name": "摩斯手电筒",
+  "description": "将输入文字转换成 ITU 国际摩斯电码，控制手机手电筒与声光震动按点划节奏发送。",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F14",
+  "theme_color": "#0B0F14",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "摩斯电码手电筒主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "将文字转换为摩斯电码并用闪光灯发送"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "摩斯手电筒"
+    },
+    {
+      "name": "permission_camera_reason",
+      "value": "用于控制手机闪光灯，按摩斯电码节奏闪烁"
+    }
+  ]
+}

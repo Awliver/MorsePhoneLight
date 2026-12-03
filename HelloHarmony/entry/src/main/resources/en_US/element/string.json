@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Morse code flashlight module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Convert text into Morse code and blink it with the flashlight"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Morse Light"
+    },
+    {
+      "name": "permission_camera_reason",
+      "value": "Used to control the flashlight and blink Morse code"
+    }
+  ]
+}

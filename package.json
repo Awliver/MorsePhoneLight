@@ -1,0 +1,27 @@
+{
+  "name": "morse-light-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cross-platform Morse code flashlight app (Android / Web PWA / HarmonyOS NEXT)",
+  "license": "Apache-2.0",
+  "workspaces": [
+    "packages/morse-core",
+    "apps/mobile"
+  ],
+  "scripts": {
+    "build:core": "npm --workspace=@morse-light/core run build",
+    "build:mobile": "npm --workspace=@morse-light/mobile run build",
+    "build": "npm run build:core && npm run build:mobile",
+    "test": "npm --workspace=@morse-light/core run test",
+    "typecheck": "npm --workspace=@morse-light/core run typecheck && npm --workspace=@morse-light/mobile run typecheck",
+    "dev:mobile": "npm --workspace=@morse-light/mobile run dev",
+    "cap:sync": "npm --workspace=@morse-light/mobile run cap:sync"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

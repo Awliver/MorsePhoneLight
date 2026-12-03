@@ -1,0 +1,13 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "morse_light_harmony",
+  "version": "1.0.0",
+  "description": "摩斯手电筒 HarmonyOS NEXT 客户端（ArkTS + ArkUI）",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.19"
+  }
+}

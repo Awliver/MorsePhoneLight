@@ -1,0 +1,25 @@
+{
+  "name": "@morse-light/mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cross-platform Morse Light mobile app (Android via Capacitor + Web PWA)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "cap:sync": "cap sync android",
+    "cap:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/app": "^6.0.2",
+    "@capacitor/core": "^6.2.0",
+    "@morse-light/core": "*"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0",
+    "vite": "^6.0.7"
+  }
+}

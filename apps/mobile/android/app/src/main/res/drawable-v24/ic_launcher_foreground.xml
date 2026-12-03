@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Soft outer glow -->
+    <path
+        android:fillColor="#33FFD54F"
+        android:pathData="M54,23 A24,24 0 1,0 54,71 A24,24 0 1,0 54,23 Z" />
+    <!-- Primary amber orb -->
+    <path
+        android:fillColor="#FFD54F"
+        android:strokeColor="#FFF4C9"
+        android:strokeWidth="1.8"
+        android:pathData="M54,31 A16,16 0 1,0 54,63 A16,16 0 1,0 54,31 Z" />
+    <!-- Bright core -->
+    <path
+        android:fillColor="#FFF8DD"
+        android:pathData="M54,39.5 A7.5,7.5 0 1,0 54,54.5 A7.5,7.5 0 1,0 54,39.5 Z" />
+    <!-- Morse dot-dash-dot motif -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M34,71.8 A3.2,3.2 0 1,0 34,78.2 A3.2,3.2 0 1,0 34,71.8 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M45.2,71.8 H62.8 A3.2,3.2 0 0,1 62.8,78.2 H45.2 A3.2,3.2 0 0,1 45.2,71.8 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M74,71.8 A3.2,3.2 0 1,0 74,78.2 A3.2,3.2 0 1,0 74,71.8 Z" />
+</vector>

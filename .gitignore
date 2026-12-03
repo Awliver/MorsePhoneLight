@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+oh_modules/
+
+# Build outputs
+packages/*/dist/
+packages/*/dist-test/
+apps/mobile/dist/
+release-artifacts/
+**/build/
+
+# IDE & Editor
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*.iml
+
+# HarmonyOS local build artifacts
+HelloHarmony/.hvigor/
+HelloHarmony/local.properties
+
+# Android local build artifacts
+apps/mobile/android/.gradle/
+apps/mobile/android/local.properties
+
+# Logs & OS files
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment files
+.env
+.env.local
+.env.*.local
